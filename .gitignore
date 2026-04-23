@@ -38,8 +38,11 @@ wheels/
 # Results and outputs
 results/
 output/
-*.json
+results/*.json
 logs/
+
+# Node
+node_modules/
 
 # OS
 .DS_Store
